@@ -332,9 +332,7 @@ The proposed platform aims to improve marketing expenditure efficiency, identify
 
 ## 15. License
 
-This project is intended for educational, research, demonstration, and business decision-support purposes.
-
-A suitable open-source license, such as the MIT License, may be added to the repository if the project is intended for public distribution.
+This repository is made publicly available for educational, academic, and classroom use. Permission is granted to access and use the code for learning, teaching, and academic demonstration purposes. Redistribution, commercial use, modification for public distribution, or incorporation into other projects requires prior written permission from the copyright holder, unless otherwise specified. This repository is provided "as is", without warranty of any kind. The author assumes no responsibility for any loss or damage arising from its use. For other permissions or licensing inquiries, please contact the author.
 
 ---
 
